@@ -1,0 +1,51 @@
+<h2>{{ form_type|upper }} FORM</h2>
+
+<form method="POST">
+
+{% if form_type == "user" %}
+Name: <input name="name"><br>
+Age: <input name="age"><br>
+Gender: <input name="gender"><br>
+Email: <input name="email"><br>
+Height: <input name="height"><br>
+Weight: <input name="weight"><br>
+{% endif %}
+
+{% if form_type == "device" %}
+Brand: <input name="brand"><br>
+Model: <input name="model"><br>
+Purchase Date: <input type="date" name="purchase"><br>
+{% endif %}
+
+{% if form_type == "activity" %}
+Device ID: <input name="device_id"><br>
+Workout Type ID: <input name="workout_id"><br>
+Steps: <input name="steps"><br>
+Distance: <input name="distance"><br>
+Calories: <input name="calories"><br>
+Start Time: <input type="datetime-local" name="start"><br>
+End Time: <input type="datetime-local" name="end"><br>
+{% endif %}
+
+{% if form_type == "health" %}
+Device ID: <input name="device_id"><br>
+Heart Rate: <input name="hr"><br>
+Blood Oxygen: <input name="oxygen"><br>
+Calories: <input name="calories"><br>
+{% endif %}
+
+{% if form_type == "sleep" %}
+Device ID: <input name="device_id"><br>
+Sleep Start: <input type="datetime-local" name="start"><br>
+Sleep End: <input type="datetime-local" name="end"><br>
+Sleep Quality: <input name="quality"><br>
+REM Time: <input name="rem"><br>
+Deep Sleep: <input name="deep"><br>
+{% endif %}
+
+<br>
+<button type="submit">Submit</button>
+</form>
+
+<br>
+<a href="/">⬅ Back</a>
